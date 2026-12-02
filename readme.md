@@ -299,7 +299,7 @@ NOTE: You shouldn't be using linux unless your hardware is not enough for a good
 
 ### 33- I want to make some deepfakes of pics and videos, what can I use?
 
-    Use: https://github.com/VisoMasterFusion/VisoMaster-Fusion      Face changer, very accurate in frontal faces.⚠ DO NOT UPLOAD FAKES OF PEOPLE TO INTERNET.
+    Use: https://github.com/gortk/VisoMaster-Lite      Face changer, very accurate in frontal faces. This fork is cleaner and seems more well maintained than the original visomaster fusion. ⚠ DO NOT UPLOAD FAKES OF PEOPLE TO INTERNET.
     
 
 NOTE: ⚠ For fakers out there, WAN (video generation) will increase your electrical bill by X2 times if you use it regularly.
