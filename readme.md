@@ -73,7 +73,8 @@ If you know a link, go to the "issues" section and post it with a brief descript
 33. [I want to make some deepfakes of pics and videos, what can I use?](#33--i-want-to-make-some-deepfakes-of-pics-and-videos-what-can-i-use)
 34. [I want to use AI voice to make videos, what can I use?](#34--i-want-to-use-ai-voice-to-make-videos-what-can-i-use)
 35. [I read that there is a “hypervisor” crack for games now, what is it?](#35--i-read-that-there-is-a-hypervisor-crack-for-games-now-what-is-it)
-36. [Any IDM (internet download manager) alternatives?](#36--any-idm-internet-download-manager-alternatives) 
+36. [Any IDM (internet download manager) alternatives?](#36--any-idm-internet-download-manager-alternatives)
+37. [I want to play the Zelda Ocarina Of Time Remake!](#37--i-want-to-play-the-zelda-ocarina-of-time-remake) 
 
 _________________
 
@@ -323,6 +324,11 @@ NOTE: ⚠ For fakers out there, WAN (video generation) will increase your electr
 
     Use: https://hydra.javad.dev/#download   Awesome IDM open source clone with video download capabilities!
     Use: https://misterdownloadmanager.com/  Awesome IDM open source clone with video download capabilities!
+
+
+### 37- I want to play the Zelda Ocarina Of Time Remake!
+
+    Use: https://longshot.magicbean.dev/  Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLLS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
 
 <br>
 <br>
