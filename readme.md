@@ -328,7 +328,7 @@ NOTE: ⚠ For fakers out there, WAN (video generation) will increase your electr
 
 ### 37- I want to play the Zelda Ocarina Of Time Remake!
 
-    Use: https://longshot.magicbean.dev/  Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLLS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
+    Use: https://longshot.magicbean.dev/  Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
 
 <br>
 <br>
