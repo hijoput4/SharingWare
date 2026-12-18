@@ -127,8 +127,7 @@ _________________
 
 ### 5- I need console game ROMS
 
-    https://nxbrew.net/ is back!! (they were hacked recently)
-
+    Use: https://nxbrew.net
     Use: https://r-roms.github.io/   (⚠ check the "Nintendo Games" on the left because the index doesn't mention NES,SNES and other consoles but ROMS are there) - Nintendo DMCA Ninjas are taking down everything Nin-related.
     For Wii-U: https://github.com/Xpl0itU/WiiUDownloader
     For Sony consoles: https://nopaystation.com/browse
@@ -181,6 +180,9 @@ NOTE: always be careful when installing apps on your cellphone. Its targeted mor
 
     Use: https://store.rg-adguard.net/
 
+Note: It doesn't work for me most of the times.
+
+
 ### 14- Need to download a video.
 
     Use: https://hydra.javad.dev/#download The program has a browser extension to detect streaming videos so you can download them.
@@ -218,7 +220,7 @@ NOTE: always be careful when installing apps on your cellphone. Its targeted mor
 
 ### 19-I have an old game and I wish to play it on a widescreen
 
-    Use: https://www.wsgf.org/   (patches)
+    Use: https://www.wsgf.org/games   (patches)
    
 ### 20- I have an old game but I just can't make it install or launch.
 
@@ -229,11 +231,9 @@ NOTE: always be careful when installing apps on your cellphone. Its targeted mor
 
     Use: https://www.old-games.ru/catalog/  (one of the best, if not the best)
     Use: https://archive.org/search?query=abandonware   -Use the search bar for specific games.
-    Use: https://www.magipack.games/   (abandonware repacks)
     
 ### 22- I need disposable email addresses
 
-    Use: https://www.ghostlymail.com/
     Use: https://www.emailnator.com/  (can create @gmail and @googlemail addresses)
     Use: https://smailpro.com/advanced   (can create @gmail addresses)
     Use: https://fake-mail-generator.vercel.app/
@@ -245,7 +245,7 @@ NOTE: Do yourself a favor and only use Qbittorrent to download.
 
 ### 24- I need proxies
 
-    Use: https://github.com/ShiftyTR/Proxy-List
+    Use: https://github.com/TheSpeedX/PROXY-List
         
 ### 25- Where can I download a Switch emulator?
 
