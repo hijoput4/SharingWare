@@ -185,7 +185,7 @@ Note: It doesn't work for me most of the times.
 
 ### 14- Need to download a video.
 
-    Use: https://hydra.javad.dev/#download The program has a browser extension to detect streaming videos so you can download them.
+    Use: https://misterdownloadmanager.com/ The program has a browser extension to detect streaming videos so you can download them.
     Use: https://github.com/yt-dlp/yt-dlp (see .15)
 
 ### 15- Need to download a video or full playlist from youtube. (*Command line (CLI) app*)
@@ -322,8 +322,8 @@ NOTE: ⚠ For fakers out there, WAN (video generation) will increase your electr
 
 ### 36- Any IDM (internet download manager) alternatives?
 
-    Use: https://hydra.javad.dev/#download   Awesome IDM open source clone with video download capabilities!
     Use: https://misterdownloadmanager.com/  Awesome IDM open source clone with video download capabilities!
+    May want to try: https://hydra.javad.dev/#download   They suddenly said no more GUI and wants to make another aria2c
 
 
 ### 37- I want to play the Zelda Ocarina Of Time Remake!
