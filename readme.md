@@ -32,7 +32,7 @@ If you know a link, go to the "issues" section and post it with a brief descript
 
 --------------
 
-# This list is a FAL "Frequently Asked Links" 2026.
+# This list is a FAL "Frequently Asked Links" 2027.
 
 ### INDEX (CTRL+F to search for a word):
 
