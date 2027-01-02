@@ -307,11 +307,6 @@ NOTE: You shouldn't be using linux unless your hardware is not enough for a good
     Use: https://github.com/gortk/VisoMaster-Lite      Face changer, very accurate in frontal faces. This fork is cleaner and seems more well maintained than the original visomaster fusion. ⚠ DO NOT UPLOAD FAKES OF PEOPLE TO INTERNET.
     
 
-NOTE: ⚠ For fakers out there, WAN (video generation) will increase your electrical bill by X2 times if you use it regularly.
-      Be adviced that video generation uses a lots of energy.
-      Stable diffusion (image generation) and this app (Visomaster) will not impact that much on your bill but still be cautious.
-
-
 ### 34- I want to use AI voice to make videos, what can I use?
 
     Use: https://github.com/masterofobzene/ChatterboxToolkitUI   ⚠ DO NOT UPLOAD FAKES OF PEOPLE TO INTERNET.
