@@ -74,7 +74,11 @@ If you know a link, go to the "issues" section and post it with a brief descript
 34. [I want to use AI voice to make videos, what can I use?](#34--i-want-to-use-ai-voice-to-make-videos-what-can-i-use)
 35. [I read that there is a “hypervisor” crack for games now, what is it?](#35--i-read-that-there-is-a-hypervisor-crack-for-games-now-what-is-it)
 36. [Any IDM (internet download manager) alternatives?](#36--any-idm-internet-download-manager-alternatives)
-37. [I want to play the Zelda Ocarina Of Time Remake!](#37--i-want-to-play-the-zelda-ocarina-of-time-remake) 
+37. [I want to play the Zelda Ocarina Of Time Remake!](#37--i-want-to-play-the-zelda-ocarina-of-time-remake)
+38. [I want to play the Starfox Remake!](#38--i-want-to-play-the-starfox-remake)
+39. [I want to play Mario Kart World!](#39--i-want-to-play-mario-kart-world)
+40. [I want to play Legend of Zelda: Tears of the Kingdom on my PC!](#40--i-want-to-play-legend-of-zelda-tears-of-the-kingdom-on-my-pc)
+41. [I want to play The Legend of Zelda: Breath of the Wild on my PC!](#41--i-want-to-play-the-legend-of-zelda-breath-of-the-wild-on-my-pc)
 
 _________________
 
@@ -328,7 +332,35 @@ NOTE: ⚠ For fakers out there, WAN (video generation) will increase your electr
 
 ### 37- I want to play the Zelda Ocarina Of Time Remake!
 
+Ahhh!... The N doing what it always does... that is selling us the same ~5 games they have again but forcing new hardware that is still an overpriced potato... Time to show them you are not that manipulable fanboy, right?
+
     Use: https://longshot.magicbean.dev/  Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
+
+
+### 38- I want to play the Starfox Remake!
+
+Here. You are 60 bucks happier now.
+
+    Use: https://github.com/SerenityG4K/SpaceAnimalsRecomp   Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
+
+
+### 39- I want to play Mario Kart World!
+
+I hope you are not paying 60 bucks for the same game since N64 but with even more secondary characters in the roster.
+
+    Use: https://github.com/adriadam10/mkw-recomp  ts a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
+
+### 40- I want to play Legend of Zelda: Tears of the Kingdom on my PC!
+
+Better visuals, better options, better performance. All that by just skipping the N hardware they force you into. (Switch 1 version.)
+
+    Use: https://github.com/valentderah/totk-pc-recomp Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
+
+### 41- I want to play The Legend of Zelda: Breath of the Wild on my PC!
+
+Better visuals, better options, better performance. All that by just skipping the N hardware they force you into. (Switch 1 version.)
+
+    Use: https://github.com/Revivedx/SavageWindRecomp Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
 
 <br>
 <br>
