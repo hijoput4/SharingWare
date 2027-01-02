@@ -332,33 +332,33 @@ NOTE: ⚠ For fakers out there, WAN (video generation) will increase your electr
 
 ### 37- I want to play the Zelda Ocarina Of Time Remake!
 
-Ahhh!... The N doing what it always does... that is selling us the same ~5 games they have again but forcing new hardware that is still an overpriced potato... Time to show them you are not that manipulable fanboy, right?
+Ahhh!... The N doing what it always does... that is selling us the same ~5 games they have again, but forcing new hardware that is still an overpriced potato... Time to show them you are not that manipulable fanboy, right?
 
     Use: https://longshot.magicbean.dev/  Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
 
 
 ### 38- I want to play the Starfox Remake!
 
-Here. You are 60 bucks happier now.
+Here. You are 60 bucks happier now. Have fun with the space animals and the mandatory cheesy anime script. 
 
     Use: https://github.com/SerenityG4K/SpaceAnimalsRecomp   Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
 
 
 ### 39- I want to play Mario Kart World!
 
-I hope you are not paying 60 bucks for the same game since N64 but with even more secondary characters in the roster.
+Did you know you have been buying the same game since 1995 again and again but with even more secondary characters in the roster?
 
     Use: https://github.com/adriadam10/mkw-recomp  ts a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
 
 ### 40- I want to play Legend of Zelda: Tears of the Kingdom on my PC!
 
-Better visuals, better options, better performance. All that by just skipping the N hardware they force you into. (Switch 1 version.)
+Better visuals, better options, better performance. A shame the endings are so bad on all Zeldas.
 
     Use: https://github.com/valentderah/totk-pc-recomp Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
 
 ### 41- I want to play The Legend of Zelda: Breath of the Wild on my PC!
 
-Better visuals, better options, better performance. All that by just skipping the N hardware they force you into. (Switch 1 version.)
+I can almost see you smiling. Your 60 bucks are safe from Japan's 60-bucks-everything company.
 
     Use: https://github.com/Revivedx/SavageWindRecomp Its a 'recompiled' project meaning: you no longer need an emulator, runs like a normal PC game, can use DLSS and other PC techs and the best of all, it compiles shaders before playing so no more stuttering.
 
