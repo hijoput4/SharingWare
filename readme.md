@@ -372,7 +372,7 @@ I can almost see you smiling. Your 60 bucks are safe from Japan's 60-bucks-every
 
 - Use [Librewolf](https://librewolf.net/installation/) instead of Firefox. Don't use any other browser except if you use tor browser (but using tor as a main browser will get you 80% internet "broken").
 
-- Use [Ublock origins](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/).
+- Use [Ublock origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/).
 
 - Stop using your real name on internet, duh!. 
 Change passwords and usernames between sites (don't use the same 
